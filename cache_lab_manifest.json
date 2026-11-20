@@ -1,0 +1,196 @@
+{
+  "git_username": "bekarysBekzhan",
+  "instance_seed": 267508602463245487,
+  "cpu_sig": "AMD64::Intel64 Family 6 Model 165 Stepping 2, GenuineIntel::12",
+  "cpu_model": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "logical_cores": 12,
+  "cache_line_size": 64,
+  "affinity_supported": false,
+  "pinned_cores": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "num_threads": 4,
+  "iterations_per_thread": 60000000,
+  "repeats": 3,
+  "thread_seeds": [
+    11668223421786443972,
+    4622194167400090841,
+    16022908986723289326,
+    8976879732336936195
+  ],
+  "results": {
+    "stride_1": {
+      "elapsed_ns": 250073800,
+      "per_thread_ns": [
+        178953900,
+        208266300,
+        220861700,
+        250073800
+      ],
+      "voluntary_ctx_switches": null,
+      "involuntary_ctx_switches": null,
+      "final_counters": [
+        240000000,
+        240000000,
+        240000000,
+        240000000
+      ],
+      "all_elapsed_ns": [
+        186097500,
+        250073800,
+        265544700
+      ],
+      "stride": 1,
+      "ns_per_update": 4.167896666666667
+    },
+    "stride_4": {
+      "elapsed_ns": 176049600,
+      "per_thread_ns": [
+        175505600,
+        170934800,
+        171372400,
+        176049600
+      ],
+      "voluntary_ctx_switches": null,
+      "involuntary_ctx_switches": null,
+      "final_counters": [
+        240000000,
+        240000000,
+        240000000,
+        240000000
+      ],
+      "all_elapsed_ns": [
+        170941800,
+        176049600,
+        177333000
+      ],
+      "stride": 4,
+      "ns_per_update": 2.93416
+    },
+    "stride_8": {
+      "elapsed_ns": 169939300,
+      "per_thread_ns": [
+        169611000,
+        169114200,
+        169800700,
+        169020600
+      ],
+      "voluntary_ctx_switches": null,
+      "involuntary_ctx_switches": null,
+      "final_counters": [
+        240000000,
+        240000000,
+        240000000,
+        240000000
+      ],
+      "all_elapsed_ns": [
+        165831200,
+        169939300,
+        172116900
+      ],
+      "stride": 8,
+      "ns_per_update": 2.8323216666666666
+    },
+    "stride_16": {
+      "elapsed_ns": 165671100,
+      "per_thread_ns": [
+        163963300,
+        163538500,
+        165490400,
+        165364600
+      ],
+      "voluntary_ctx_switches": null,
+      "involuntary_ctx_switches": null,
+      "final_counters": [
+        240000000,
+        240000000,
+        240000000,
+        240000000
+      ],
+      "all_elapsed_ns": [
+        165142700,
+        165671100,
+        177533300
+      ],
+      "stride": 16,
+      "ns_per_update": 2.761185
+    },
+    "private": {
+      "elapsed_ns": 4539200,
+      "per_thread_ns": [
+        4330700,
+        4223500,
+        4268500,
+        4281000
+      ],
+      "voluntary_ctx_switches": null,
+      "involuntary_ctx_switches": null,
+      "final_counters": [
+        240000000,
+        240000000,
+        240000000,
+        240000000
+      ],
+      "all_elapsed_ns": [
+        4499500,
+        4539200,
+        4631700
+      ],
+      "stride": 8,
+      "ns_per_update": 0.07565333333333334
+    }
+  },
+  "summary": {
+    "elapsed_ns": {
+      "stride_1": 250073800,
+      "stride_4": 176049600,
+      "stride_8": 169939300,
+      "stride_16": 165671100,
+      "private": 4539200
+    },
+    "ns_per_update": {
+      "stride_1": 4.167896666666667,
+      "stride_4": 2.93416,
+      "stride_8": 2.8323216666666666,
+      "stride_16": 2.761185,
+      "private": 0.07565333333333334
+    },
+    "slowdown_stride1_vs_stride8": 1.4715477820610066,
+    "slowdown_stride4_vs_stride8": 1.0359557795047996,
+    "slowdown_stride16_vs_stride8": 0.9748839732775173,
+    "slowdown_stride8_vs_private": 37.43816090941135,
+    "slowdown_stride1_vs_private": 55.09204265068735
+  },
+  "parity": {
+    "stride_1": true,
+    "stride_4": true,
+    "stride_8": true,
+    "stride_16": true,
+    "private": true
+  },
+  "expected_final_counters": [
+    240000000,
+    240000000,
+    240000000,
+    240000000
+  ],
+  "llvm_audit": {
+    "kernel_function_found": true,
+    "store_i64": 5,
+    "load_i64": 5,
+    "pyobject_refs_in_kernel": 0,
+    "gil_released_in_wrapper": true,
+    "ir_total_lines": 311
+  },
+  "gil_contrast": {
+    "1_threads_total_ns": 216237100,
+    "1_threads_updates": 1000000,
+    "4_threads_total_ns": 790738400,
+    "4_threads_updates": 4000000,
+    "slowdown_4_vs_1_for_same_per_thread_work": 3.6568118976808326
+  },
+  "verification_passed": true
+}
